@@ -4,7 +4,8 @@
 #takes input from the user which consists of the target recipient, donors, recipients, donor friends and match scores between donors and recipients.
 #isInCycle() method prints a boolean value which indicates if there exists a donation cycle where the target recipient can successfully
 #receive a kidney. "query" variable shows the target recipient.
-#I will also provide sample inputs which our professors gave us for the purpose of testing our code.
+#I also provided sample inputs which our professors gave us for the purpose of testing our code. To run this code, you should copy and
+#paste the content of the test file as an input.
 
 def isInCycle(match_scores,donor_friends,query):
     donor_queue = []
